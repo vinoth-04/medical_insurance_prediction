@@ -7,7 +7,7 @@ st.set_page_config(page_title="Medical Insurance Predictor", layout="centered")
 st.title(" Medical Insurance Cost Predictor")
 st.markdown("Predict your expected insurance cost based on health & lifestyle inputs.")
 
-model_path = "medical_in_model.pkl"
+model_path = "prediction_model.pkl"
 
 if not os.path.exists(model_path):
     st.error(" Model file not found! Please ensure 'medical_insurance_model.pkl' is in the same folder.")
